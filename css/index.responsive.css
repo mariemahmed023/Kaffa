@@ -1,0 +1,75 @@
+@media (max-width: 1300px) {
+    header nav .container .navbar-brand{
+        width: 20%;
+    }
+
+    header nav.navbar .navbar-nav{
+        background-color: var(--bs-black);
+        text-align: center;
+        margin: initial;
+        margin-left: auto;
+    }
+
+    header nav.navbar .navbar-toggler::focus{
+        box-shadow: none;
+    }
+
+    header .carousel-inner .carousel-item .carousel-caption p {
+        width: 100%;
+    }
+
+    header .carousel-inner .carousel-item.active .carousel-caption>h2 {
+        font-size: clamp(30px, 5vw, 50px);
+    }
+
+    #Menu .cover{
+        overflow-x: auto;
+    }
+
+    #Menu ul{
+        width: max-content;
+    }
+
+    #Menu .box{
+        width: 100%;
+        margin: auto;
+    }
+
+    #BeansCoffee .container h3{
+        font-size: 30px;
+    }
+
+    #BeansCoffee .container i{
+        font-size: 50px;
+    }
+
+    #exampleModal .modal-dialog .modal-content {
+        width: 90%;
+    }
+}
+
+
+@media (min-width: 371px) and (max-width: 1300px) {
+    #Services .container .row img{
+    width: 300px;
+    margin: auto;
+    display: block;
+}
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {}
+
+@media (min-width: 769px) and (max-width: 1300px) {}
+
+@media (min-width: 993px) and (max-width: 1300px) {
+    header nav.navbar .navbar-nav{
+        background-color: transparent;
+    }
+
+    #About .special-card{
+        width: 200px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+}

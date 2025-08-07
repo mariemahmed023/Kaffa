@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Oswald",sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Sansita Swashed", system-ui;
+}
+
+#About,
+#Menu{
+    background-image:  url("../images/leaves_pattern-469e0d34.png");
+    background-position: center;
+    background-size: cover;
+    background-color: var(--bs-success);
+}
